@@ -1,0 +1,15 @@
+-- ============================================================================
+-- DEPRECATED SCHEMA FILE — DO NOT EXECUTE
+-- ============================================================================
+-- Campus Groups tables, helper functions, triggers, RLS policies, and Realtime
+-- configuration have been consolidated into the single canonical schema:
+--
+--   supabase/campus_connect_schema.sql
+--
+-- Storage bucket definitions and `storage.objects` policies live in:
+--
+--   supabase/storage_setup.sql
+--
+-- This file intentionally contains no executable SQL statements so duplicate or
+-- outdated policies cannot accidentally be applied to a Supabase project.
+-- ============================================================================
